@@ -1,7 +1,7 @@
 ## Hi there 👋
 # I'm Sanket Surkar
 
-.NET Developer with 4 years of experience in ASP.NET Core, Web API, SQL Server, and enterprise application development.
+Full Stack .NET Developer with 4.4 years of experience in ASP.NET Core, Web API, SQL Server, and enterprise application development.
 
 ## Technical Skills
 - C#
@@ -15,6 +15,8 @@
 - TFS
 - Azure fundamentals
 - Instana
+- Copilot
+- 
   
 
 ## Professional Experience
@@ -23,6 +25,7 @@
 - Batch processing systems
 - Third-party API integrations
 - Production support and performance optimization
+  
 
 ## Projects
 - Asset Management Systems  
